@@ -1,0 +1,15 @@
+/* estilos.css (versão profissional compacta) */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+:root{--bg:#1f2937;--panel:#111827;--accent:#3b82f6;--success:#10b981;--danger:#ef4444;--muted:#9ca3af;--cell-border:rgba(255,255,255,0.06);--font:'Poppins',sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:var(--font);background:var(--bg);color:#fff;min-height:100vh;display:flex;justify-content:center;padding:20px}
+.jogo-wrapper{width:100%;max-width:1120px;background:linear-gradient(180deg,#0b1221,#0f1724);border-radius:14px;padding:22px;box-shadow:0 12px 30px rgba(2,6,23,0.7)}
+.board{width:100%;max-width:560px;aspect-ratio:1/1;display:grid;border-radius:10px;position:relative;overflow:hidden;margin:10px auto;background:rgba(255,255,255,0.02)}
+.cell{border:1px solid var(--cell-border);display:flex;justify-content:center;align-items:center;position:relative}
+.robot{position:absolute;width:80%;height:80%;max-width:56px;max-height:56px;transition:transform 300ms cubic-bezier(.2,.9,.2,1);pointer-events:none}
+.overlay-home,.overlay-hole{width:70%;height:70%;object-fit:contain;pointer-events:none}
+.path-dot{position:absolute;width:10px;height:10px;border-radius:50%;background:var(--accent);opacity:0.9;transform:translate(-50%,-50%);pointer-events:none}
+.tela-mensagem{position:fixed;inset:0;display:flex;justify-content:center;align-items:center;background:rgba(1,2,6,0.6);z-index:50;display:none}
+.tela-mensagem[aria-hidden="false"]{display:flex}
+.mensagem-box{background:var(--panel);padding:22px;border-radius:12px;text-align:center;box-shadow:0 10px 30px rgba(0,0,0,0.6)}
+#passos{padding:8px;background:rgba(255,255,255,0.02);border-radius:8px;min-height:48px;min-width:260px}
